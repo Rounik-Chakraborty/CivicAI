@@ -1,0 +1,11 @@
+department_id,department_name,description,responsible_categories,typical_resolution_days,emergency_contact_required,escalation_level
+DEP001,Municipal Corporation,"Generic local civic body for municipal services, drainage, local safety and civic coordination",Drainage & Sewage; Street Lights; Municipal Services; Public Safety; Housing & Civic Infrastructure; Other,7,True,Municipal
+DEP002,Water Supply Department,Generic utility function for drinking water distribution and pipelines,Water Supply,5,True,Department
+DEP003,Public Works Department,Generic public works function for roads and civic structures,Roads & Potholes; Public Infrastructure,18,True,Department
+DEP004,Electricity Department,Generic electricity utility function for power supply and electrical hazards,Electricity,4,True,Department
+DEP005,Sanitation Department,Generic solid-waste and sanitation service function,Garbage & Sanitation,3,False,Department
+DEP006,Transport Department,Generic public transport service and passenger infrastructure function,Public Transport,10,False,Department
+DEP007,Traffic Department,Generic traffic management and parking enforcement function,Traffic & Parking,5,True,Department
+DEP008,Public Health Department,Generic public health service and facility oversight function,Public Health Services,8,True,Department
+DEP009,Urban Development Department,Generic urban public-space and civic-infrastructure development function,Parks & Public Spaces; Housing & Civic Infrastructure,20,False,Department
+DEP010,Revenue/Administrative Department,Generic administrative function for government documents and certificates,Government Documents & Certificates,12,False,Department

@@ -1,0 +1,58 @@
+category,subcategory,description,responsible_department,typical_priority,typical_resolution_days
+Water Supply,No water supply,Synthetic civic-service issue subtype for water supply.,Water Supply Department,High,3
+Water Supply,Low water pressure,Synthetic civic-service issue subtype for water supply.,Water Supply Department,Medium,4
+Water Supply,Dirty water,Synthetic civic-service issue subtype for water supply.,Water Supply Department,High,5
+Water Supply,Water leakage,Synthetic civic-service issue subtype for water supply.,Water Supply Department,Medium,6
+Water Supply,Pipeline damage,Synthetic civic-service issue subtype for water supply.,Water Supply Department,High,12
+Water Supply,Irregular supply,Synthetic civic-service issue subtype for water supply.,Water Supply Department,Medium,5
+Water Supply,Contaminated water,Synthetic civic-service issue subtype for water supply.,Water Supply Department,Critical,10
+Roads & Potholes,Pothole,Synthetic civic-service issue subtype for roads & potholes.,Public Works Department,Medium,8
+Roads & Potholes,Damaged road surface,Synthetic civic-service issue subtype for roads & potholes.,Public Works Department,Medium,18
+Roads & Potholes,Road cave-in,Synthetic civic-service issue subtype for roads & potholes.,Public Works Department,Critical,25
+Roads & Potholes,Missing road markings,Synthetic civic-service issue subtype for roads & potholes.,Public Works Department,Low,10
+Garbage & Sanitation,Garbage not collected,Synthetic civic-service issue subtype for garbage & sanitation.,Sanitation Department,Medium,2
+Garbage & Sanitation,Overflowing garbage bin,Synthetic civic-service issue subtype for garbage & sanitation.,Sanitation Department,Medium,2
+Garbage & Sanitation,Illegal dumping,Synthetic civic-service issue subtype for garbage & sanitation.,Sanitation Department,High,7
+Garbage & Sanitation,Dead animal removal,Synthetic civic-service issue subtype for garbage & sanitation.,Sanitation Department,High,1
+Garbage & Sanitation,Public toilet sanitation,Synthetic civic-service issue subtype for garbage & sanitation.,Sanitation Department,Medium,4
+Drainage & Sewage,Blocked drain,Synthetic civic-service issue subtype for drainage & sewage.,Municipal Corporation,Medium,6
+Drainage & Sewage,Sewage overflow,Synthetic civic-service issue subtype for drainage & sewage.,Municipal Corporation,High,8
+Drainage & Sewage,Flooding,Synthetic civic-service issue subtype for drainage & sewage.,Municipal Corporation,High,12
+Drainage & Sewage,Broken manhole cover,Synthetic civic-service issue subtype for drainage & sewage.,Municipal Corporation,High,4
+Street Lights,Street light not working,Synthetic civic-service issue subtype for street lights.,Municipal Corporation,Medium,3
+Street Lights,Flickering street light,Synthetic civic-service issue subtype for street lights.,Municipal Corporation,Low,4
+Street Lights,Damaged street light pole,Synthetic civic-service issue subtype for street lights.,Municipal Corporation,High,10
+Electricity,Power outage,Synthetic civic-service issue subtype for electricity.,Electricity Department,High,2
+Electricity,Frequent power cuts,Synthetic civic-service issue subtype for electricity.,Electricity Department,Medium,4
+Electricity,Damaged electrical pole,Synthetic civic-service issue subtype for electricity.,Electricity Department,Critical,7
+Electricity,Exposed electrical wires,Synthetic civic-service issue subtype for electricity.,Electricity Department,Critical,3
+Public Transport,Bus service unavailable,Synthetic civic-service issue subtype for public transport.,Transport Department,Medium,7
+Public Transport,Overcrowded public transport,Synthetic civic-service issue subtype for public transport.,Transport Department,Medium,12
+Public Transport,Bus stop infrastructure,Synthetic civic-service issue subtype for public transport.,Transport Department,Low,14
+Traffic & Parking,Traffic signal not working,Synthetic civic-service issue subtype for traffic & parking.,Traffic Department,High,2
+Traffic & Parking,Illegal parking,Synthetic civic-service issue subtype for traffic & parking.,Traffic Department,Medium,5
+Traffic & Parking,Traffic congestion,Synthetic civic-service issue subtype for traffic & parking.,Traffic Department,Medium,10
+Traffic & Parking,Blocked pedestrian crossing,Synthetic civic-service issue subtype for traffic & parking.,Traffic Department,Medium,5
+Public Infrastructure,Damaged footpath,Synthetic civic-service issue subtype for public infrastructure.,Public Works Department,Medium,14
+Public Infrastructure,Broken public building facility,Synthetic civic-service issue subtype for public infrastructure.,Public Works Department,Medium,20
+Public Infrastructure,Unsafe bridge/structure,Synthetic civic-service issue subtype for public infrastructure.,Public Works Department,Critical,30
+Government Documents & Certificates,Certificate processing delay,Synthetic civic-service issue subtype for government documents & certificates.,Revenue/Administrative Department,Medium,14
+Government Documents & Certificates,Incorrect document record,Synthetic civic-service issue subtype for government documents & certificates.,Revenue/Administrative Department,High,10
+Government Documents & Certificates,Online service issue,Synthetic civic-service issue subtype for government documents & certificates.,Revenue/Administrative Department,Low,5
+Public Health Services,Hospital cleanliness,Synthetic civic-service issue subtype for public health services.,Public Health Department,High,5
+Public Health Services,Medicine unavailable,Synthetic civic-service issue subtype for public health services.,Public Health Department,High,6
+Public Health Services,Staff shortage,Synthetic civic-service issue subtype for public health services.,Public Health Department,Medium,20
+Public Health Services,Unsafe public health condition,Synthetic civic-service issue subtype for public health services.,Public Health Department,Critical,10
+Municipal Services,Water tanker request,Synthetic civic-service issue subtype for municipal services.,Municipal Corporation,High,3
+Municipal Services,Animal nuisance,Synthetic civic-service issue subtype for municipal services.,Municipal Corporation,Medium,8
+Municipal Services,Encroachment,Synthetic civic-service issue subtype for municipal services.,Municipal Corporation,Medium,25
+Public Safety,Unsafe abandoned structure,Synthetic civic-service issue subtype for public safety.,Municipal Corporation,Critical,30
+Public Safety,Open hazard,Synthetic civic-service issue subtype for public safety.,Municipal Corporation,Critical,2
+Public Safety,Repeated nuisance hotspot,Synthetic civic-service issue subtype for public safety.,Municipal Corporation,High,12
+Parks & Public Spaces,Park maintenance,Synthetic civic-service issue subtype for parks & public spaces.,Urban Development Department,Low,10
+Parks & Public Spaces,Broken playground equipment,Synthetic civic-service issue subtype for parks & public spaces.,Urban Development Department,High,7
+Parks & Public Spaces,Public space cleanliness,Synthetic civic-service issue subtype for parks & public spaces.,Urban Development Department,Medium,3
+Housing & Civic Infrastructure,Damaged community facility,Synthetic civic-service issue subtype for housing & civic infrastructure.,Urban Development Department,Medium,25
+Housing & Civic Infrastructure,Waterlogging in housing area,Synthetic civic-service issue subtype for housing & civic infrastructure.,Municipal Corporation,High,12
+Housing & Civic Infrastructure,Unsafe civic housing structure,Synthetic civic-service issue subtype for housing & civic infrastructure.,Urban Development Department,Critical,45
+Other,Unclassified civic issue,Synthetic civic-service issue subtype for other.,Municipal Corporation,Low,10

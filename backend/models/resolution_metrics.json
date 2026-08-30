@@ -1,0 +1,17 @@
+{
+  "mae": 1.444,
+  "rmse": 1.714,
+  "r2": 0.934,
+  "feature_columns": [
+    "category",
+    "subcategory",
+    "priority",
+    "location_type",
+    "urban_rural",
+    "severity_score",
+    "affected_people_estimate",
+    "days_reported",
+    "has_safety_risk",
+    "has_service_outage"
+  ]
+}
